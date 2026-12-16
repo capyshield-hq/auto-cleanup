@@ -230,7 +230,11 @@ fn project_artifact_scanner_only_finds_known_artifacts_in_marked_projects() {
     )
     .unwrap();
     assert_eq!(candidates.len(), 1);
-    assert_eq!(candidates[0].path.as_deref(), Some(artifact.as_path()));
+    let expected_artifact = artifact.canonicalize().unwrap();
+    assert_eq!(
+        candidates[0].path.as_deref(),
+        Some(expected_artifact.as_path())
+    );
 
     let candidates =
         cleanup::scan_project_artifacts_from(&[roots.path().to_path_buf()], recent, 24, |_| {
@@ -277,7 +281,11 @@ fn browser_cache_scanner_requires_age_and_no_open_use() {
     let candidates =
         cleanup::scan_browser_caches_from(&paths, stale_cutoff, 24, |_| Ok(false)).unwrap();
     assert_eq!(candidates.len(), 1);
-    assert_eq!(candidates[0].path.as_deref(), Some(cache.as_path()));
+    let expected_cache = cache.canonicalize().unwrap();
+    assert_eq!(
+        candidates[0].path.as_deref(),
+        Some(expected_cache.as_path())
+    );
 
     let candidates =
         cleanup::scan_browser_caches_from(&paths, stale_cutoff, 24, |_| Ok(true)).unwrap();
