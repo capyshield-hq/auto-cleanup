@@ -1,0 +1,24 @@
+# CapyClean
+
+CapyClean is a local-first cleanup CLI for macOS and Linux. Official source:
+https://github.com/capyshield-hq/capyclean
+
+## Installation
+
+- Prefer the official tagged-release installer in `install.sh`. It downloads
+  the platform archive and its SHA-256 file, verifies the checksum, and installs
+  to `~/.local/bin` by default.
+- If no tagged release exists yet, use a Rust toolchain. With Homebrew:
+  `brew install rust`, then
+  `cargo install --locked --git https://github.com/capyshield-hq/capyclean.git capyclean`.
+- Do not use `sudo` or install from unofficial mirrors.
+- Verify with `capyclean --version` and report the installed path.
+
+## Consent and safety
+
+- Installation is not consent to run cleanup. Do not run `capyclean setup`,
+  approve categories, clean files, or create a schedule unless the user asks.
+- If the user asks for setup, show the selected categories, age thresholds,
+  project roots, and exact planned operations before any schedule is created.
+- Never broaden an approved policy, target user documents or agent conversation
+  data, delete a whole project/worktree, or run with elevated privileges.
