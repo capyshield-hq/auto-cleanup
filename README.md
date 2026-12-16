@@ -2,15 +2,19 @@
   <img src="assets/capyclean.png" alt="CapyClean capybara sweeping logo" width="220">
 </p>
 
-# CapyClean
+<h1 align="center">CapyClean</h1>
 
-**Less cleanup busywork for Software Engineers, DevSecOps, and everyone who builds or operates software.**
+<p align="center">
+  <strong>Less cleanup busywork for Software Engineers, DevSecOps, and everyone who builds or operates software.</strong>
+</p>
 
-[![CI](https://github.com/capyshield-hq/capyclean/actions/workflows/ci.yml/badge.svg)](https://github.com/capyshield-hq/capyclean/actions/workflows/ci.yml)
-[![Release](https://github.com/capyshield-hq/capyclean/actions/workflows/release.yml/badge.svg)](https://github.com/capyshield-hq/capyclean/actions/workflows/release.yml)
-[![Platform: macOS and Linux](https://img.shields.io/badge/platform-macOS%20%7C%20Linux-blue)](#supported-cleanup-targets)
-[![Rust 1.75+](https://img.shields.io/badge/rust-1.75%2B-orange)](Cargo.toml)
-[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-green)](LICENSE)
+<p align="center">
+  <a href="https://github.com/capyshield-hq/capyclean/actions/workflows/ci.yml"><img src="https://github.com/capyshield-hq/capyclean/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/capyshield-hq/capyclean/actions/workflows/release.yml"><img src="https://github.com/capyshield-hq/capyclean/actions/workflows/release.yml/badge.svg" alt="Release"></a>
+  <a href="#supported-cleanup-targets"><img src="https://img.shields.io/badge/platform-macOS%20%7C%20Linux-blue" alt="Platform: macOS and Linux"></a>
+  <a href="Cargo.toml"><img src="https://img.shields.io/badge/rust-1.75%2B-orange" alt="Rust 1.75+"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-green" alt="License: Apache-2.0"></a>
+</p>
 
 CapyClean helps reclaim space from stale development caches and container
 artifacts on macOS and Linux. Its Rust CLI, `capyclean`, discovers available
