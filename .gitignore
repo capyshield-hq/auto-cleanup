@@ -1,0 +1,12 @@
+# Rust build output
+/target/
+*.rs.bk
+
+# Release archives and checksums
+/dist/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
