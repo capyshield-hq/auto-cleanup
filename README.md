@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/capyclean.svg" alt="CapyClean capybara logo" width="144">
+  <img src="assets/capyclean.png" alt="CapyClean capybara sweeping logo" width="220">
 </p>
 
 # CapyClean
